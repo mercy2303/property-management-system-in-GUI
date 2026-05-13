@@ -1,0 +1,11 @@
+Monthly Summary (2026-05-11)
+=====================================
+Total Properties: 4
+Total Tenants: 6
+Available Properties: 3
+-------------------------------------
+Completed Revenue: $3700.00
+Total Expenses:    $9934230.00
+-------------------------------------
+Net Profit:        $-9930530.00
+=====================================

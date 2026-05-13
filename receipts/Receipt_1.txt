@@ -1,0 +1,18 @@
+*************************************************
+*           PROPERTY MANAGEMENT SYSTEM          *
+*                OFFICIAL RECEIPT               *
+*************************************************
+
+Receipt Number      : 1
+Transaction Date    : 2024-01-01
+Lease ID            : 1
+-------------------------------------------------
+AMOUNT PAID         : $1,200.00
+PAYMENT STATUS      : COMPLETED
+-------------------------------------------------
+
+Verified By: System Administrator
+Generated At: 2026-05-11 15:29:33
+
+      Thank you for choosing our services!       
+*************************************************
